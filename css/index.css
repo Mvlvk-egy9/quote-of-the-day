@@ -1,0 +1,96 @@
+
+
+body {
+  height: 100vh;
+  background: -webkit-gradient(linear, left bottom, left top, from(#4E56C0), to(#9B5DE0));
+  background: -o-linear-gradient(bottom, #4E56C0, #9B5DE0);
+  background: linear-gradient(0deg, #4E56C0, #9B5DE0);
+  -webkit-animation: rotateGradient 10s linear infinite;
+          animation: rotateGradient 10s linear infinite;
+  background-size: cover;
+}
+@-webkit-keyframes rotateGradient {
+  0% {
+    background: -webkit-gradient(linear, left bottom, left top, from(#4E56C0), to(#9B5DE0));
+    background: linear-gradient(0deg, #4E56C0, #9B5DE0);
+  }
+  25% {
+    background: -webkit-gradient(linear, left top, right top, from(#4E56C0), to(#9B5DE0));
+    background: linear-gradient(90deg, #4E56C0, #9B5DE0);
+  }
+  50% {
+    background: -webkit-gradient(linear, left top, left bottom, from(#4E56C0), to(#9B5DE0));
+    background: linear-gradient(180deg, #4E56C0, #9B5DE0);
+  }
+  75% {
+    background: -webkit-gradient(linear, right top, left top, from(#4E56C0), to(#9B5DE0));
+    background: linear-gradient(270deg, #4E56C0, #9B5DE0);
+  }
+  100% {
+    background: -webkit-gradient(linear, left bottom, left top, from(#4E56C0), to(#9B5DE0));
+    background: linear-gradient(360deg, #4E56C0, #9B5DE0);
+  }
+}
+@keyframes rotateGradient {
+  0% {
+    background: -webkit-gradient(linear, left bottom, left top, from(#4E56C0), to(#9B5DE0));
+    background: -o-linear-gradient(bottom, #4E56C0, #9B5DE0);
+    background: linear-gradient(0deg, #4E56C0, #9B5DE0);
+  }
+  25% {
+    background: -webkit-gradient(linear, left top, right top, from(#4E56C0), to(#9B5DE0));
+    background: -o-linear-gradient(left, #4E56C0, #9B5DE0);
+    background: linear-gradient(90deg, #4E56C0, #9B5DE0);
+  }
+  50% {
+    background: -webkit-gradient(linear, left top, left bottom, from(#4E56C0), to(#9B5DE0));
+    background: -o-linear-gradient(top, #4E56C0, #9B5DE0);
+    background: linear-gradient(180deg, #4E56C0, #9B5DE0);
+  }
+  75% {
+    background: -webkit-gradient(linear, right top, left top, from(#4E56C0), to(#9B5DE0));
+    background: -o-linear-gradient(right, #4E56C0, #9B5DE0);
+    background: linear-gradient(270deg, #4E56C0, #9B5DE0);
+  }
+  100% {
+    background: -webkit-gradient(linear, left bottom, left top, from(#4E56C0), to(#9B5DE0));
+    background: -o-linear-gradient(bottom, #4E56C0, #9B5DE0);
+    background: linear-gradient(360deg, #4E56C0, #9B5DE0);
+  }
+}
+.style-font{
+    font-family: Impact;
+    font-weight: 700;
+    font-size: 80px;
+}
+.style-p{
+    font-weight: 400;
+    font-size: 35px;
+    font-family: Times;
+}
+.hover-btn{
+    background-color: #533483;
+    -webkit-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+    transition: all 0.5s ease;
+    border: solid #533483 5px ;
+    font-family: Impact;
+    letter-spacing: 1px;
+    color: #f8f9fa;
+
+}
+.hover-btn:hover{
+    background-color:#D78FEE;
+    border: solid #D78FEE 5px ;
+    color: #f8f9fa;
+}
+.quote{
+    font-family: Times;
+    font-weight: 400;
+    font-size: 35px;
+}
+.quote-p{
+    font-family: Times;
+    font-weight: 400;
+    font-size: 20px;
+}
